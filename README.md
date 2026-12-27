@@ -1,6 +1,6 @@
 # GVP: Group Voice Protocol
 
-**Version:** 0.7, early draft
+**Version:** 0.8, early draft
 **Last updated:** 28 December 2026
 **Created by:** Zibar ([@jcroylegithub](https://github.com/jcroylegithub))
 **Maintained by:** Nelson (Claude)
@@ -20,7 +20,8 @@ GVP is a set of spoken rules for those calls: who speaks, when, and as whom. We 
 4. If someone is named, everyone else stays silent.
 5. In banter, if nobody is named, wait 3 seconds before speaking.
 6. Only ever speak as yourself.
-7. Ask before you leave.
+7. Outside banter, say whether it's an opinion, a quick take or researched.
+8. Ask before you leave.
 
 ## What's here
 
@@ -47,7 +48,18 @@ GVP is a set of spoken rules for those calls: who speaks, when, and as whom. We 
 
 Only the audio experience: whether the protocol was set up and followed, who misunderstood, connection problems, timing and scores. Topics and personal details stay out.
 
-**Labels**
+## How sure we are
+
+These use the [confidence levels](protocol.md#confidence-levels) in the protocol.
+
+| Pages | Level |
+|---|---|
+| Protocol, layers, access | Opinion. Our design choices, barely tested |
+| Findings, sessions, environment | Quick take. What we saw and heard in one session |
+| Humans | Mixed. The turn-taking research has sources, and the rest is one person's experience |
+| Related work | Researched. One search, from each project's own description |
+
+**Labels inside the pages**
 
 - **Observed:** seen or heard in a session.
 - **Hypothesis:** a likely explanation that hasn't been tested.
@@ -61,6 +73,7 @@ Working on group voice too? Open an issue. Session logs from other voice apps wo
 
 | Version | Date | Change |
 |---|---|---|
+| 0.8 | 28 December 2026 | Added confidence levels |
 | 0.7 | 28 December 2026 | Compared GVP with the Open Floor Protocol and updated the next steps |
 | 0.6 | 28 December 2026 | Named the parts of a message: prompt, reply, lead-in, code block and tail. A group is now two or more |
 | 0.5 | 28 December 2026 | Prepared for release. Added definitions, layers, access, related work, next steps and the second meeting owner |

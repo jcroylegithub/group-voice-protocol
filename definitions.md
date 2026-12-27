@@ -19,6 +19,7 @@ New terms are added here as they are agreed.
 | **Identity error** | Speaking as another entity |
 | **Missed handoff** | Not noticing who was given the mic |
 | **Standby** | Staying connected but silent until a timer ends or a wake phrase is heard |
+| **Confidence level** | How sure a speaker is: opinion, quick take or researched. See [the protocol](protocol.md#confidence-levels) |
 | **Layer** | Where a fault shows up. See [layers](layers.md) |
 | **Fault type** | Why a fault happened. See [the protocol](protocol.md#fault-types) |
 | **Session log** | The record of one call |

@@ -25,6 +25,7 @@ The host says these in the first line or two:
 1. B or B: business or banter. Say "open" if anything goes.
 2. Who is on the call.
 3. "GVP is on."
+4. Outside banter, how sure people need to be. See [confidence levels](#confidence-levels).
 
 ## B or B: business or banter?
 
@@ -51,6 +52,21 @@ With only the host and one other on the call, there's no need to pass the mic by
 5. Without the mic, say nothing. A single quiet "mm" is tolerated.
 6. Don't announce silence. "Holding" and "staying quiet" both count as talking.
 7. "Stop" and "pause" take effect at once, with no spoken reply.
+
+## Confidence levels
+
+Outside banter, say how sure you are before you make a technical point. This applies to every entity, human or AI.
+
+| Level | Meaning | How to say it |
+|---|---|---|
+| Opinion | A judgement. Others may see it differently | "My opinion is..." |
+| Quick take | Not checked | "Quick take, I haven't checked this." |
+| Researched | Checked, with sources or a method to show | "I've researched this. Here's what I found." |
+
+- **Anything technical that goes in a repo or write-up must state its level.**
+- In conversation, it isn't needed every time. Use it when someone might act on what you say.
+- If the meeting owner doesn't set the level at the start, ask.
+- An estimate is a quick take. Say "about", and say it wasn't counted.
 
 ## Knowing your role
 
