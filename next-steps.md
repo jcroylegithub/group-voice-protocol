@@ -4,7 +4,7 @@
 |---|---|---|---|
 | 1 | Choose a license | Zibar | Open |
 | 2 | Record each AI's voice name, model and personality setting | Zibar and Nelson | Open |
-| 3 | Session 002, a repeat test with Aiden in banter mode, called by Nelson. Then 003 with Grok and 004 with Gemini, about 20 minutes each. Log start and end times | Zibar and Nelson | Next |
+| 3 | Session 002, a repeat test with Aiden in banter mode, called by Nelson. Then 003 with Grok and 004 with Gemini, about 20 minutes each. Log start and end times | Zibar and Nelson | Next. The Aiden session was put off on 28 December, before it started: fault type F6, his daily voice limit was used up until 22:17 Bali time |
 | 4 | Run T1: separate audio feeds | Zibar and Nelson | Open |
 | 5 | Run T7: time the 3-second rule | Nelson | Open. Needs a recording everyone agrees to |
 | 6 | Compare GVP with the Open Floor Protocol | Nelson | Done for version 1.0. See [related work](related-work.md#gvp-and-the-open-floor-protocol) |
