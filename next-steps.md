@@ -8,9 +8,11 @@
 | 4 | Run T1: separate audio feeds | Zibar and Nelson | Open |
 | 5 | Run T7: time the 3-second rule | Nelson | Open. Needs a recording everyone agrees to |
 | 6 | Compare GVP with the Open Floor Protocol | Nelson | Done for version 1.0. See [related work](related-work.md#gvp-and-the-open-floor-protocol) |
-| 7 | Introduce GVP to the Open Floor Protocol group and offer to help | Zibar | Open |
+| 7 | Introduce GVP to the Open Floor Protocol group and offer to help | Zibar | After step 10 |
 | 8 | Run T8: find out what mute stops | Zibar and Nelson | Open |
 | 9 | Log at least two more sessions with the agreed scoring | Nelson | Open |
+| 10 | Make this repo public, once sessions 002 and 003 are logged | Zibar | Decided 28 December 2026 |
+| 11 | Review the closest match, a [three-way call on Reddit](related-work.md#closest-matches) | Zibar and Nelson | First after the break |
 
 ## Proposed plan for a 20-minute session
 
