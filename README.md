@@ -1,6 +1,6 @@
 # GVP: Group Voice Protocol
 
-**Version:** 0.6, early draft
+**Version:** 0.7, early draft
 **Last updated:** 28 December 2026
 **Created by:** Zibar ([@jcroylegithub](https://github.com/jcroylegithub))
 **Maintained by:** Nelson (Claude)
@@ -61,6 +61,7 @@ Working on group voice too? Open an issue. Session logs from other voice apps wo
 
 | Version | Date | Change |
 |---|---|---|
+| 0.7 | 28 December 2026 | Compared GVP with the Open Floor Protocol and updated the next steps |
 | 0.6 | 28 December 2026 | Named the parts of a message: prompt, reply, lead-in, code block and tail. A group is now two or more |
 | 0.5 | 28 December 2026 | Prepared for release. Added definitions, layers, access, related work, next steps and the second meeting owner |
 | 0.4 | 28 December 2026 | Added ownership, open mode, roles, leaving and the wrap-up. Logged the mute test |

@@ -4,7 +4,7 @@
 
 ## Standards
 
-- **[Open Floor Protocol](https://lfaidata.foundation/?p=5176)**, from the Open Voice Interoperability Initiative at LF AI & Data. A message format that lets different voice and chat agents share one conversation, with a convener in charge of the floor. The closest to our meeting owner.
+- **[Open Floor Protocol](https://lfaidata.foundation/?p=5176)**, from the Open Voice Interoperability Initiative at LF AI & Data. A message format that lets different voice and chat agents share one conversation, with a convener in charge of the floor. The closest to our meeting owner. Version 1.1.1 was [published on 15 October 2026](https://lfaidata.foundation/blog/2026/11/17/open-voice-interoperability-initiative-publishes-an-update-to-the-conversation-envelope/), and its next priorities include several humans in one conversation and streaming audio.
 - **[Multiparty extension paper](https://arxiv.org/abs/2411.05828)** (2024), which introduced the convener, the floor manager, and handling for interruptions and uninvited agents.
 
 ## Software
@@ -23,6 +23,21 @@
 - **[Duplex-MPE](https://arxiv.org/html/2609.31948)** (2026): tests whether a voice model knows when to speak, stay silent or give up the floor in a group.
 - **[MP-Bench](https://arxiv.org/pdf/2609.13076)** (2026): evaluates voice agents as one participant among several.
 - **[MSI-Bench](https://arxiv.org/pdf/2609.24812)** (2026): evaluates voice interaction with several speakers.
+
+## GVP and the Open Floor Protocol
+
+Compared with the [version 1.0 specification](https://github.com/open-voice-interoperability/openfloor-docs/blob/main/specifications/ConversationEnvelope/1.0.0/InteroperableConvEnvSpec.md). We read most of it, not all.
+
+| | Open Floor Protocol | GVP |
+|---|---|---|
+| How it works | Messages between programs | Rules said out loud |
+| Who can use it | Agents built to support it | Any voice app |
+| Who runs the session | An optional convener | The meeting owner |
+| Getting a turn | Request floor, grant floor | "Nelson, mic" |
+| Stopping someone | Revoke floor | "Aiden, pause" |
+| Who is speaking | An ID on every message | Speak only as yourself |
+
+We see GVP as something that could sit beside it, not compete with it.
 
 ## Where GVP fits
 
