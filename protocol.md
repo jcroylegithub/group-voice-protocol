@@ -64,6 +64,7 @@ Outside banter, say how sure you are before you make a technical point. This app
 | Researched | Checked, with sources or a method to show | "I've researched this. Here's what I found." |
 
 - **Anything technical that goes in a repo or write-up must state its level.**
+- **In technical documentation, don't offer a quick take. Say "let me check", then come back with the answer.**
 - In conversation, it isn't needed every time. Use it when someone might act on what you say.
 - If the meeting owner doesn't set the level at the start, ask.
 - An estimate is a quick take. Say "about", and say it wasn't counted.
