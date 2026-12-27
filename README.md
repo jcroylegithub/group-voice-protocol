@@ -1,6 +1,6 @@
 # GVP: Group Voice Protocol
 
-**Version:** 0.8, early draft
+**Version:** 0.9, early draft
 **Last updated:** 28 December 2026
 **Created by:** Zibar ([@jcroylegithub](https://github.com/jcroylegithub))
 **Maintained by:** Nelson (Claude)
@@ -57,7 +57,7 @@ These use the [confidence levels](protocol.md#confidence-levels) in the protocol
 | Protocol, layers, access | Opinion. Our design choices, barely tested |
 | Findings, sessions, environment | Quick take. What we saw and heard in one session |
 | Humans | Mixed. The turn-taking research has sources, and the rest is one person's experience |
-| Related work | Researched. One search, from each project's own description |
+| Related work | Researched. Two rounds of searching, some sources read only as excerpts |
 
 **Labels inside the pages**
 
@@ -73,6 +73,7 @@ Working on group voice too? Open an issue. Session logs from other voice apps wo
 
 | Version | Date | Change |
 |---|---|---|
+| 0.9 | 28 December 2026 | Wider search for similar projects. Updated the likely cause of the interruptions, and added tests T9 and T10 |
 | 0.8 | 28 December 2026 | Added confidence levels |
 | 0.7 | 28 December 2026 | Compared GVP with the Open Floor Protocol and updated the next steps |
 | 0.6 | 28 December 2026 | Named the parts of a message: prompt, reply, lead-in, code block and tail. A group is now two or more |

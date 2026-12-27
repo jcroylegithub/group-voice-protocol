@@ -1,32 +1,49 @@
 # Related work
 
-**GVP is not the first project to work on this.** This list comes from a first search on 28 December 2026. It is based on each project's own description. We haven't tested any of them.
+**Confidence:** researched. Two rounds of searching on 28 December 2026, covering code, standards, research and personal experiments. We read some sources in full, and others only as a summary or search excerpt, marked with *. We haven't tested any of the software.
 
-## Standards
+## The short answer
 
-- **[Open Floor Protocol](https://lfaidata.foundation/?p=5176)**, from the Open Voice Interoperability Initiative at LF AI & Data. A message format that lets different voice and chat agents share one conversation, with a convener in charge of the floor. The closest to our meeting owner. Version 1.1.1 was [published on 15 October 2026](https://lfaidata.foundation/blog/2026/11/17/open-voice-interoperability-initiative-publishes-an-update-to-the-conversation-envelope/), and its next priorities include several humans in one conversation and streaming audio.
-- **[Multiparty extension paper](https://arxiv.org/abs/2411.05828)** (2024), which introduced the convener, the floor manager, and handling for interruptions and uninvited agents.
+**GVP is not the first project to work on this.** Others have written rules for several voice assistants, built apps where AIs share a call, and tried our exact experiment.
 
-## Software
+**We didn't find** a published, versioned set of spoken rules for ordinary voice apps from rival companies, with session logs showing what happened. That is a narrow gap, and we may have missed something. If you know of one, please open an issue. We'd rather join in than repeat it.
+
+## Closest matches
+
+| Match | What it is | Same as GVP | Different from GVP |
+|---|---|---|---|
+| **[Three-way call on Reddit](https://www.reddit.com/r/artificial/comments/1y98wbu/i_put_claude_and_chatgpt_voice_modes_side_by_side/)** ([summary](https://agihunt.info/en/p/1a22cd252878e5a6ebdc9daaa1c)*, November 2026) | One person, with Claude and ChatGPT voice on two phones | Same setup, same interruptions, and the same fix: name who speaks | One post, as far as we could see. No written protocol |
+| **[Open Floor Protocol](https://github.com/open-voice-interoperability/openfloor-docs)** (Linux Foundation, version 1.0 in 2025) | A message format for agents sharing a conversation | A convener, a floor, and ways to give or take the turn | Needs agents built for it |
+| **[Multi-Agent Design Guide](https://developer.amazon.com/en-US/alexa/voice-interoperability/design-guide.html)*** (Amazon and partners, 2020) | Guidance for several companies' assistants on one device | Rival assistants, clear identity, one responds at a time | Wake words, for device makers |
+| **[Multiple Voice Assistant Dialogs and Arbitration](https://ds6yc8t7pnx74.cloudfront.net/content/dam/Multiple_Voice_Assistant_Dialogs_and_Arbitration.pdf)** (Amazon and Panasonic Automotive, 2023) | A paper on turn-taking between assistants in a car | Treats talking over others as rude, and allows one conversation at a time | A central program decides who speaks |
+| **[group.call](https://dev.to/chovy/groupcall-a-party-line-for-people-and-ai-agents-1n2j)** (2026) | A phone line that people and AI agents dial into | One floor, 2 seconds of silence, and answer when addressed | Runs on its own system |
+| **[AgentCall](https://agentcall.dev/blog/multi-agent-meetings)** (2026) | Several agents in one online meeting | "Speak only when addressed by name" | Agents join through its software |
+| **[pass-the-mic](https://github.com/rahuloruganti/pass-the-mic)*** | A voice roundtable of agents on people's laptops | A host, and passing the mic | A server manages the turns |
+
+## Other software
 
 | Project | What it describes |
 |---|---|
-| [multi-agent-voice-bridge](https://github.com/BenFrohman/multi-agent-voice-bridge) | One human and many agents on a call, with a floor controller |
-| [voice-roundtable](https://github.com/Darknetzz/voice-roundtable) | A spoken group chat with several AI models, run from one app |
-| [NodeVoice](https://github.com/HomenShum/NodeVoice) | Voice agents on separate devices, coordinated by one shared room |
-| [obey-voice](https://github.com/Obedience-Corp/obey-voice) | Group voice chat with several agents |
-| [the-floor](https://github.com/ravi-labs/the-floor) | Agents that compete for the mic |
-| [floor-control](https://github.com/Nathani21/floor-control) | Compares ways to choose which AI speaks next, or none, in text chat |
+| [AI Group Call](https://www.producthunt.com/products/ai-group-call)* | A phone app where 2 to 8 AI voices join one call, including Claude, GPT, Gemini and Grok |
+| [voice-roundtable](https://github.com/Darknetzz/voice-roundtable)* | A spoken group chat with several AI models, run from one app |
+| [multi-agent-voice-bridge](https://github.com/BenFrohman/multi-agent-voice-bridge)* | One human and many agents on a call, with a floor controller |
+| [NodeVoice](https://github.com/HomenShum/NodeVoice)* | Voice agents on separate devices, coordinated by one shared room |
+| [obey-voice](https://github.com/Obedience-Corp/obey-voice)* | Group voice chat with several agents |
+| [the-floor](https://github.com/ravi-labs/the-floor)* | Agents that compete for the mic |
+| [floor-control](https://github.com/Nathani21/floor-control)* | Compares ways to choose which AI speaks next, or none, in text chat |
 
-## Research
+## Research and standards drafts
 
-- **[Duplex-MPE](https://arxiv.org/html/2609.31948)** (2026): tests whether a voice model knows when to speak, stay silent or give up the floor in a group.
-- **[MP-Bench](https://arxiv.org/pdf/2609.13076)** (2026): evaluates voice agents as one participant among several.
-- **[MSI-Bench](https://arxiv.org/pdf/2609.24812)** (2026): evaluates voice interaction with several speakers.
+- **[Duplex-MPE](https://arxiv.org/html/2609.31948)*** (2026): tests whether a voice model knows when to speak, stay silent or give up the floor in a group.
+- **[MP-Bench](https://arxiv.org/pdf/2609.13076)*** (2026): evaluates voice agents as one participant among several.
+- **[MSI-Bench](https://arxiv.org/pdf/2609.24812)*** (2026): evaluates voice interaction with several speakers.
+- **[Jarvis](https://arxiv.org/pdf/2610.07506)*** (2026): a speech agent that joins human group conversations and waits for an opening.
+- **[Live Agent Interaction over MoQ](https://datatracker.ietf.org/doc/draft-liu-moq-live-agent-interaction/)*** (July 2026): an early internet standards draft that includes turn-taking between a user and an AI agent.
+- **[Multiparty extension paper](https://arxiv.org/abs/2411.05828)*** (2024): introduced the Open Floor convener and floor manager.
 
 ## GVP and the Open Floor Protocol
 
-Compared with the [version 1.0 specification](https://github.com/open-voice-interoperability/openfloor-docs/blob/main/specifications/ConversationEnvelope/1.0.0/InteroperableConvEnvSpec.md). We read most of it, not all.
+Compared with the [version 1.0 specification](https://github.com/open-voice-interoperability/openfloor-docs/blob/main/specifications/ConversationEnvelope/1.0.0/InteroperableConvEnvSpec.md). We read most of it, not all. Version 1.1.1 was [published on 15 October 2026](https://lfaidata.foundation/blog/2026/11/17/open-voice-interoperability-initiative-publishes-an-update-to-the-conversation-envelope/), and its next priorities include several humans in one conversation and streaming audio.
 
 | | Open Floor Protocol | GVP |
 |---|---|---|
@@ -39,8 +56,9 @@ Compared with the [version 1.0 specification](https://github.com/open-voice-inte
 
 We see GVP as something that could sit beside it, not compete with it.
 
-## Where GVP fits
+## What we learned from them
 
-The software above builds one system that controls every agent. GVP starts from a different place: **ordinary voice apps from different companies, in one room, with no shared software.** The only controls are spoken rules, and what we publish is what happened.
-
-We didn't find another project doing exactly that, but this was one search, not a full review. If you know of one, please open an issue. We'd rather join in than repeat it.
+1. **The problem is real.** Someone else ran the same test and got the same kind of mess.
+2. **Naming the speaker is the common answer.** Several of these projects arrived at it separately.
+3. **Our "mm"s may be part of the problem.** In the three-way call, one AI's "uh-huh" made the other think it was its turn.
+4. **A separate feed for each speaker helps.** group.call transcribes every line separately, so its agents know who said what. That supports our test T1.

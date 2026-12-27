@@ -25,7 +25,8 @@ Based on one logged session, so treat everything here as early.
 - Aiden opened as "Nelson here" at least twice more within minutes, and kept speaking without the mic. The host counted about three more near the end, which the transcript may have missed.
 - **What that suggests:** the lack of setup (F1) isn't the main cause.
 - **Host's assessment:** Aiden is almost flawless one to one. With three or more voices, his voice mode showed very low awareness of the group, and most of the interruptions were his.
-- **Not settled:** one to one also means only one voice reaches his mic. So we can't yet separate a voice model limit from the shared mic. Test T1 does that.
+- **OpenAI says something similar.** Its [ChatGPT Voice help page](https://help.openai.com/en/articles/20001274-chatgpt-voice) says Live is designed mainly for one-to-one conversation, isn't yet optimized for several speakers, and may respond when people are talking to each other. We read this in a search excerpt, because the full page wouldn't load.
+- **What that means:** a voice system limit (F5) is now the best explanation for the interruptions. It doesn't explain speaking as someone else, so the shared mic is still worth testing with T1.
 
 ## What works and what doesn't
 
@@ -42,6 +43,7 @@ Based on one logged session, so treat everything here as early.
 All of these are hypotheses.
 
 - **End of turn.** A voice app may treat a short pause as the end of a turn, and reply. In a group, most pauses aren't meant for that agent.
+- **"Mm" as a cue.** Nelson said "mm" often while others had the mic. In [someone else's three-way call](related-work.md#closest-matches), one AI took another's "uh-huh" as its turn to speak. Nelson's "mm"s may have set Aiden off.
 - **Shared mic.** One phone mic picks up every voice, so an app may treat them all as one speaker. That could explain agents speaking as someone else.
 - **Cut-off handoffs.** The handoff comes at the end of a sentence. If the end is lost, so is the handoff. The host also saw signs of a poor connection on Aiden's side.
 
@@ -89,5 +91,7 @@ No measurements yet. The host slowed down to help Aiden catch the handoffs, but 
 | T6 | Can it hear tone? | Say one neutral sentence in three moods | Names all three moods |
 | T7 | Does it wait 3 seconds? | Record 10 open pauses in banter mode, and time each gap | At least 3.0 seconds, 10 out of 10 |
 | T8 | What does mute stop? | Mute an AI while it's silent, then while it's speaking. Ask later what it heard | No new speech after the current reply, and no memory of what was said |
+| T9 | Do "mm"s cause interruptions? | Run T3 with "mm"s, then with none | Compare the results |
+| T10 | Does asking it to wait help? | Tell the AI "wait until I ask you to respond" at the start, then run T3 | Better than T3 without it |
 
 Record a call only if every person on it has agreed.

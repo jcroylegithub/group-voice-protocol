@@ -137,7 +137,7 @@ Log each rater separately, and put the raw counts beside the scores. Nelson does
 ## Open
 
 1. If "mic" gets cut off, a name-first handoff leaves only the name, which means listen. Test T4 should show whether name first still helps.
-2. Should "mm" be allowed in business mode?
+2. Should "mm" be allowed at all? It may make another AI think it has the turn. See test T9.
 3. How does an agent signal a fault or something urgent without the mic?
 4. Does anything change when a second human joins?
 5. Do the identity rules still apply in open mode?
