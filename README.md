@@ -31,7 +31,7 @@ GVP is a set of spoken rules for those calls: who speaks, when, and as whom. We 
 | [protocol.md](protocol.md) | The full rules, scoring and fault types |
 | [layers.md](layers.md) | Sorting faults into four layers |
 | [findings.md](findings.md) | What works, what doesn't, and tests to run |
-| [sessions/](sessions/) | One log for each call |
+| [sessions/](sessions/) | One log for each call, and one text round |
 | [access.md](access.md) | How a new human or AI joins |
 | [humans.md](humans.md) | How people take turns, and what AIs are missing |
 

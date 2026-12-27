@@ -71,6 +71,10 @@ Both on 28 December 2026, with Aiden muted in the ChatGPT phone app.
 
 **Hypothesis:** muting stops new sound going in, but replies already under way still play. Test T8 checks it.
 
+## Text compared with voice
+
+In one [text round](sessions/text-001-2026-12-28.md), Aiden followed the rules much better than he did by voice. It isn't a fair comparison yet: a person carried every message, so he had no chance to interrupt. A fair test needs the same rules, the same crew and live turns.
+
 ## Usage limits
 
 The host saw a usage timer come up in the ChatGPT app while Aiden was muted, which suggests muted time may count. Neither AI could say how much voice time or usage it had left. An AI that hits a limit mid-call could look like a connection fault, so it has its own type, F6.
