@@ -1,6 +1,6 @@
 # Related work
 
-**Confidence:** researched. Two rounds of searching on 28 December 2026, covering code, standards, research and personal experiments. We read some sources in full, and others only as a summary or search excerpt, marked with *. We haven't tested any of the software.
+**Confidence:** researched. Two rounds of searching on 28 December 2026, covering code, Discord bots, standards, research and personal experiments. We read some sources in full, and others only as a summary or search excerpt, marked with *. We haven't tested any of the software.
 
 ## The short answer
 
@@ -31,6 +31,15 @@
 | [obey-voice](https://github.com/Obedience-Corp/obey-voice)* | Group voice chat with several agents |
 | [the-floor](https://github.com/ravi-labs/the-floor)* | Agents that compete for the mic |
 | [floor-control](https://github.com/Nathani21/floor-control)* | Compares ways to choose which AI speaks next, or none, in text chat |
+
+## Discord voice bots
+
+| Project | What it describes |
+|---|---|
+| [echotwin](https://github.com/AlanY1an/echotwin)* | A voice bot that works best one to one, with an experimental group mode that decides whether each line is meant for it |
+| [openclaw-voice](https://github.com/MCKRUZ/openclaw-voice)* | Agents that listen in a voice channel and speak only when they judge it useful |
+| [VoiceCordAI](https://github.com/Monoese/VoiceCordAI)* | One bot in a shared call. A person starts and stops each turn |
+| [channelchoir](https://github.com/meistro57/channelchoir)* | A conductor that picks which of several AI characters speaks next, in a text channel |
 
 ## Research and standards drafts
 
