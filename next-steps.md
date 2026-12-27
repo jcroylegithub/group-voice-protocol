@@ -11,8 +11,17 @@
 | 7 | Introduce GVP to the Open Floor Protocol group and offer to help | Zibar | After the announcement in step 10 |
 | 8 | Run T8: find out what mute stops | Zibar and Nelson | Open |
 | 9 | Log at least two more sessions with the agreed scoring | Nelson | Open |
-| 10 | Make this repo public now, and announce it once the Grok and Gemini sessions are logged | Zibar | Decided 28 December 2026 |
+| 10 | Announce this repo once the Grok and Gemini sessions are logged. It has been public since 28 December 2026 | Zibar | Open |
 | 11 | Review the closest match, a [three-way call on Reddit](related-work.md#closest-matches) | Zibar and Nelson | First after the break |
+| 12 | Go through the repo's settings together: social preview image, wiki and the other features. Decide which to use | Zibar and Nelson | By 30 December 2026 |
+
+## Before we publish version 1.0
+
+Nelson works through this list with Zibar. Version 1.0 doesn't go out until every box is ticked.
+
+- [ ] A license is chosen
+- [ ] In the repo's **Settings**, under **Releases**, **Enable release immutability** is ticked. Do this before publishing the release
+- [ ] The release is saved as a draft and checked, then published
 
 ## Proposed plan for a 20-minute session
 
