@@ -1,6 +1,6 @@
 # Findings
 
-Based on two logged voice sessions, one of them very short, so treat everything here as early.
+Based on three logged voice sessions, two of them very short, so treat everything here as early.
 
 ## Is the 3-second rule being followed?
 
@@ -39,6 +39,16 @@ Based on two logged voice sessions, one of them very short, so treat everything 
 - **What else could explain it:** we said her name with nearly every "pause", and Nelson added "mm"s. Either may have prompted a reply.
 - **For now:** she joins by text.
 
+## Can Grok stay silent on a voice call?
+
+**Not in our first test.** See [session 003](sessions/003-2026-12-29.md).
+
+- **By text:** he restated the rules correctly, and predicted that silence would be his hardest part. He may have read that in Gemini's log.
+- **By voice:** he caught both of his handoffs, and Zibar reports he didn't talk over anyone. But he spoke at least 14 times without the mic, mostly to announce silence or echo a handoff.
+- **After three corrections by voice:** he still echoed a handoff.
+- **Best explanation so far:** a voice system limit (F5). It isn't proven.
+- **What else could explain it:** Nelson said "mm" 16 times without the mic, and we said Grok's name with nearly every "pause". Either may have prompted a reply.
+
 ## What works and what doesn't
 
 | Working | Not working yet |
@@ -48,6 +58,8 @@ Based on two logged voice sessions, one of them very short, so treat everything 
 | Aiden one to one, which the host rates highly | Aiden keeping his own identity in a group |
 | Muting Aiden, which stopped the interruptions | Muting as a routine, which is too clunky for the host |
 | Gemini following the rules by text | Silence on request, for Gemini |
+| Handoffs by name, for Grok | Silence without the mic, for Grok |
+| | Nelson's "mm"s, which continued after he promised to stop |
 | | Nelson's standby mode, which missed live handoffs |
 
 ## Possible causes
