@@ -1,6 +1,6 @@
 # Session NNN
 
-Leave out topics and personal details. Write "not recorded" instead of guessing.
+Leave out topics, personal details and locations. Give all dates and times in UTC. Write "not recorded" instead of guessing.
 
 | | |
 |---|---|

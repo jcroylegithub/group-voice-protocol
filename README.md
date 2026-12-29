@@ -46,7 +46,7 @@ GVP is a set of spoken rules for those calls: who speaks, when, and as whom. We 
 
 ## What gets logged
 
-Only the audio experience: whether the protocol was set up and followed, who misunderstood, connection problems, timing and scores. Topics and personal details stay out.
+Only the audio experience: whether the protocol was set up and followed, who misunderstood, connection problems, timing and scores. Topics, personal details and locations stay out. All times are in UTC.
 
 ## How sure we are
 

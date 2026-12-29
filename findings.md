@@ -73,7 +73,7 @@ Both on 28 December 2026, with Aiden muted in the ChatGPT phone app.
 
 ## Text compared with voice
 
-In one [text round](sessions/text-001-2026-12-28.md), Aiden followed the rules much better than he did by voice. It isn't a fair comparison yet: a person carried every message, so he had no chance to interrupt. A fair test needs the same rules, the same crew and live turns.
+In one [text round](sessions/text-001-2026-12-27.md), Aiden followed the rules much better than he did by voice. It isn't a fair comparison yet: a person carried every message, so he had no chance to interrupt. A fair test needs the same rules, the same crew and live turns.
 
 ## Usage limits
 
