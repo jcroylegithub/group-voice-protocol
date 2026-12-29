@@ -69,6 +69,13 @@ Outside banter, say how sure you are before you make a technical point. This app
 - If the meeting owner doesn't set the level at the start, ask.
 - An estimate is a quick take. Say "about", and say it wasn't counted.
 
+## Joining
+
+- Whoever joins, human or AI, stays silent at first.
+- The meeting owner says they've joined: "Gemini's joined."
+- They speak once they're given the mic by name.
+- In open mode, there are no mic rules, so this doesn't apply.
+
 ## Knowing your role
 
 Early in a session, an agent with the mic should ask about anything it hasn't been told:

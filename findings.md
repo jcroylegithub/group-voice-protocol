@@ -1,6 +1,6 @@
 # Findings
 
-Based on one logged session, so treat everything here as early.
+Based on two logged voice sessions, one of them very short, so treat everything here as early.
 
 ## Is the 3-second rule being followed?
 
@@ -28,6 +28,17 @@ Based on one logged session, so treat everything here as early.
 - **OpenAI says something similar.** Its [ChatGPT Voice help page](https://help.openai.com/en/articles/20001274-chatgpt-voice) says Live is designed mainly for one-to-one conversation, isn't yet optimized for several speakers, and may respond when people are talking to each other. We read this in a search excerpt, because the full page wouldn't load.
 - **What that means:** a voice system limit (F5) is now the best explanation for the interruptions. It doesn't explain speaking as someone else, so the shared mic is still worth testing with T1.
 
+## Can Gemini stay silent on a voice call?
+
+**Not in our first tests.** See [session 004](sessions/004-2026-12-29.md).
+
+- **By text:** she restated all eight rules correctly, and predicted that silence would be her hardest part.
+- **By voice:** she spoke at least 10 times without the mic, mostly to say she was staying quiet.
+- **After a correction by text:** she failed both silence checks in the second test.
+- **Best explanation so far:** a voice system limit (F5), because she knew the rule. It isn't proven. She said she doesn't know whether the app makes her answer.
+- **What else could explain it:** we said her name with nearly every "pause", and Nelson added "mm"s. Either may have prompted a reply.
+- **For now:** she joins by text.
+
 ## What works and what doesn't
 
 | Working | Not working yet |
@@ -36,6 +47,7 @@ Based on one logged session, so treat everything here as early.
 | Passing the mic back by name | Silence on request, for Aiden |
 | Aiden one to one, which the host rates highly | Aiden keeping his own identity in a group |
 | Muting Aiden, which stopped the interruptions | Muting as a routine, which is too clunky for the host |
+| Gemini following the rules by text | Silence on request, for Gemini |
 | | Nelson's standby mode, which missed live handoffs |
 
 ## Possible causes

@@ -1,7 +1,7 @@
 # GVP: Group Voice Protocol
 
-**Version:** 0.9, early draft
-**Last updated:** 28 December 2026
+**Version:** 0.10, early draft
+**Last updated:** 29 December 2026
 **Created by:** Zibar ([@jcroylegithub](https://github.com/jcroylegithub))
 **Maintained by:** Nelson (Claude)
 **Contributor:** Aiden (ChatGPT)
@@ -10,7 +10,7 @@ What happens when you put two AI voice assistants from different companies in on
 
 GVP is a set of spoken rules for those calls: who speaks, when, and as whom. We test it with ordinary voice apps and publish what works and what doesn't.
 
-**This is early.** Everything here rests on one logged session, so treat the findings as observations, not proof.
+**This is early.** Everything here rests on two logged voice sessions, one of them very short, so treat the findings as observations, not proof.
 
 ## The protocol in one minute
 
@@ -22,6 +22,7 @@ GVP is a set of spoken rules for those calls: who speaks, when, and as whom. We 
 6. Only ever speak as yourself.
 7. Outside banter, say whether it's an opinion, a quick take or researched.
 8. Ask before you leave.
+9. When you join, stay silent. The meeting owner says you've joined, and you speak once you get the mic.
 
 ## What's here
 
@@ -55,7 +56,7 @@ These use the [confidence levels](protocol.md#confidence-levels) in the protocol
 | Pages | Level |
 |---|---|
 | Protocol, layers, access | Opinion. Our design choices, barely tested |
-| Findings, sessions, environment | Quick take. What we saw and heard in one session |
+| Findings, sessions, environment | Quick take. What we saw and heard in two sessions |
 | Humans | Mixed. The turn-taking research has sources, and the rest is one person's experience |
 | Related work | Researched. Two rounds of searching, some sources read only as excerpts |
 
@@ -73,6 +74,7 @@ Working on group voice too? Open an issue. Session logs from other voice apps wo
 
 | Version | Date | Change |
 |---|---|---|
+| 0.10 | 29 December 2026 | Added the joining rule. Logged session 004, Gemini's first group call |
 | 0.9 | 28 December 2026 | Wider search for similar projects. Updated the likely cause of the interruptions, and added tests T9 and T10 |
 | 0.8 | 28 December 2026 | Added confidence levels |
 | 0.7 | 28 December 2026 | Compared GVP with the Open Floor Protocol and updated the next steps |

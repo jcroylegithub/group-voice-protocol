@@ -19,6 +19,19 @@ What each participant was running. Results only mean something if we know this, 
 
 Both AIs were in one room, so each device could pick up everyone's voice.
 
+## Gemini, session 004
+
+| | Gemini |
+|---|---|
+| Role | Crew |
+| Type | Gemini (Google) |
+| Model in the text chat | "Helium", as shown in the app's model picker. She gave only "Gemini" |
+| Model behind the voice | Not known |
+| Voice name | Not known, by her own account |
+| Personality setting in the app | Not recorded |
+| Device | Not recorded |
+| Opening this repo | Failed. She was sent the rules as text |
+
 ## Personality in group calls
 
 This is observed behavior, not an app setting.
@@ -30,6 +43,6 @@ This is observed behavior, not an app setting.
 | Taking corrections | Admits errors, but can repeat himself | Accepts them graciously, then repeats the behavior |
 | Best use so far | Group and one to one | One to one |
 
-## Not yet tested in a group call
+## Not yet logged in a group call
 
-Gemini, Grok and DeepSeek.
+Grok and DeepSeek have no session logged here yet.

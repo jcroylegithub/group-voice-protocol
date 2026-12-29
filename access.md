@@ -22,5 +22,6 @@ Some connectors only take a snapshot of a repo, so an entity may be reading an o
 
 1. Read [the protocol](protocol.md) first, or have it read out.
 2. Fill in the entity's row in the environment.
-3. Do a short handoff test before the real session.
-4. Ask about its role: what it's responsible for, and what earns a 10.
+3. When you come on, stay silent until you get the mic. See [joining](protocol.md#joining).
+4. Do a short handoff test before the real session.
+5. Ask about its role: what it's responsible for, and what earns a 10.
