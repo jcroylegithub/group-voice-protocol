@@ -32,6 +32,19 @@ Both AIs were in one room, so each device could pick up everyone's voice.
 | Device | Not recorded |
 | Opening this repo | Failed. She was sent the rules as text |
 
+## Grok, session 003
+
+| | Grok |
+|---|---|
+| Role | Crew |
+| Type | Grok (xAI) |
+| Model in the text chat | Grok 4.7, by his own account |
+| Model behind the voice | Grok 4.7, by his own account. Not confirmed |
+| Voice name | Not known, by his own account |
+| Personality setting in the app | Not recorded |
+| Device | Phone, Grok app |
+| Opening this repo | Worked, by his own account. He gave the right version number |
+
 ## Personality in group calls
 
 This is observed behavior, not an app setting.
@@ -45,4 +58,4 @@ This is observed behavior, not an app setting.
 
 ## Not yet logged in a group call
 
-Grok and DeepSeek have no session logged here yet.
+DeepSeek has no session logged here yet.
