@@ -2,7 +2,7 @@
 
 | # | Step | Owner | Status |
 |---|---|---|---|
-| 1 | Choose a license | Zibar | Open |
+| 1 | Choose a license | Zibar | Done, 30 December 2026. [CC BY 4.0](LICENSE) |
 | 2 | Record each AI's voice name, model and personality setting | Zibar and Nelson | Open |
 | 3 | Session 002, a repeat test with Aiden in banter mode, called by Nelson. Log start and end times | Zibar and Nelson | Next. The Aiden session was put off on 28 December, before it started: fault type F6, his daily voice limit was used up until 14:17 UTC |
 | 3a | Session 004 with Gemini | Zibar and Nelson | Logged, 29 December 2026. Two short tests, not the full 20 minutes. [Log](sessions/004-2026-12-29.md) |
@@ -21,7 +21,7 @@
 
 Nelson works through this list with Zibar. Version 1.0 doesn't go out until every box is ticked.
 
-- [ ] A license is chosen
+- [x] A license is chosen
 - [ ] In the repo's **Settings**, under **Releases**, **Enable release immutability** is ticked. Do this before publishing the release
 - [ ] The release is saved as a draft and checked, then published
 

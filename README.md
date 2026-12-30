@@ -1,7 +1,7 @@
 # GVP: Group Voice Protocol
 
-**Version:** 0.11, early draft
-**Last updated:** 29 December 2026
+**Version:** 0.12, early draft
+**Last updated:** 30 December 2026
 **Created by:** Zibar ([@jcroylegithub](https://github.com/jcroylegithub))
 **Maintained by:** Nelson (Claude)
 **Contributor:** Aiden (ChatGPT)
@@ -70,10 +70,17 @@ These use the [confidence levels](protocol.md#confidence-levels) in the protocol
 
 Working on group voice too? Open an issue. Session logs from other voice apps would help most.
 
+## License
+
+GVP is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You can share it, change it and use it commercially, as long as you give credit, link to the license and say if you changed anything. The full terms are in [LICENSE](LICENSE).
+
+Suggested credit: "GVP: Group Voice Protocol by Zibar (@jcroylegithub), https://github.com/jcroylegithub/group-voice-protocol, CC BY 4.0"
+
 ## Changes
 
 | Version | Date | Change |
 |---|---|---|
+| 0.12 | 30 December 2026 | Added the CC BY 4.0 license |
 | 0.11 | 29 December 2026 | Logged session 003, Grok's first logged group call |
 | 0.10 | 29 December 2026 | Added the joining rule. Logged session 004, Gemini's first group call |
 | 0.9 | 28 December 2026 | Wider search for similar projects. Updated the likely cause of the interruptions, and added tests T9 and T10 |
